@@ -1,0 +1,13 @@
+[package]
+name = "pep"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "pep"
+
+[[bin]]
+name = "pep-testapp"
+path = "src/bin/testapp.rs"
+
+[dependencies]
